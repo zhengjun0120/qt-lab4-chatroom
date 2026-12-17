@@ -47,12 +47,17 @@ ServerWindow::ServerWindow(QWidget *parent) : QWidget(parent)
         QPushButton#primaryButton:disabled { background: #99c9c3; color: #f0fdfa; }
         QSpinBox {
             min-height: 28px; padding: 0 6px; border: 1px solid #cbd5e1; border-radius: 6px;
-            background: #ffffff; selection-background-color: #0f766e; selection-color: #ffffff;
+            background: #ffffff; color: #1e293b; selection-background-color: #0f766e; selection-color: #ffffff;
         }
+        QSpinBox QLineEdit { color: #1e293b; background: transparent; }
+        QSpinBox:disabled { background: #f1f5f9; color: #94a3b8; }
         QPlainTextEdit#logView {
             background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px;
-            padding: 8px; color: #1e293b; selection-background-color: #99f6e4;
+            padding: 8px; color: #1e293b; selection-background-color: #99f6e4; selection-color: #0f172a;
         }
+        QMenu { background-color: #ffffff; color: #1e293b; border: 1px solid #cbd5e1; }
+        QMenu::item { padding: 5px 20px; }
+        QMenu::item:selected { background-color: #ccfbf1; color: #115e59; }
         QListWidget#userList {
             background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px;
             padding: 6px; color: #1e293b; outline: none;

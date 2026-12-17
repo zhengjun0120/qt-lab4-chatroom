@@ -51,6 +51,20 @@ ClientWindow::ClientWindow(QWidget *parent) : QWidget(parent)
             background: #ffffff; color: #0f172a; font-size: 13px;
         }
         QComboBox:disabled { background: #f1f5f9; color: #94a3b8; }
+        QComboBox QAbstractItemView {
+            background-color: #ffffff; color: #0f172a; border: 1px solid #cbd5e1;
+            border-radius: 6px; padding: 4px; outline: 0;
+            selection-background-color: #ccfbf1; selection-color: #115e59;
+        }
+        QComboBox QAbstractItemView::item {
+            color: #0f172a; background-color: #ffffff; min-height: 26px; padding: 2px 8px;
+        }
+        QComboBox QAbstractItemView::item:hover { background-color: #f1f5f9; }
+        QComboBox QAbstractItemView::item:selected { background-color: #ccfbf1; color: #115e59; }
+        QSpinBox QLineEdit { color: #0f172a; background: transparent; }
+        QMenu { background-color: #ffffff; color: #1e293b; border: 1px solid #cbd5e1; }
+        QMenu::item { padding: 5px 20px; }
+        QMenu::item:selected { background-color: #ccfbf1; color: #115e59; }
         QPushButton {
             min-height: 30px; padding: 0 14px; border-radius: 7px; font-size: 13px;
             border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
