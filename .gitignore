@@ -1,0 +1,8 @@
+build/
+*.user
+*.o
+moc_*.cpp
+qrc_*.cpp
+Makefile*
+.qmake.stash
+server.log
